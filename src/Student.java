@@ -4,14 +4,14 @@ import java.util.*;
  * Must implement calculateConnectionStrength(), which calculates how "close" a student is with another student
  */
 public abstract class Student {
-    protected String name;
-    protected int age;
-    protected String gender;
-    protected int year;
-    protected String major;
-    protected double gpa;
-    protected List<String> roommatePreferences;
-    protected List<String> previousInternships;
+    public String name;
+    public int age;
+    public String gender;
+    public int year;
+    public String major;
+    public double gpa;
+    public List<String> roommatePreferences;
+    public List<String> previousInternships;
     /**
      * Returns theoretical edge weight between this student and another student
      * @param other student to calculate connection with
