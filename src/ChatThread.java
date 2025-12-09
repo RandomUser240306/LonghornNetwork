@@ -5,9 +5,10 @@ import java.util.concurrent.Semaphore;
  * Implementation of Runnable used to allow multithreading in student chats
  */
 public class ChatThread implements Runnable {
-    private UniversityStudent sender;
-    private UniversityStudent receiver;
+    private String sender;
+    private String receiver;
     private String message;
+    private ClientHandler server;
     private static final Semaphore semaphore = new Semaphore(1);
     /**
      * Constructor for ChatThread
@@ -15,11 +16,12 @@ public class ChatThread implements Runnable {
      * @param receiver the UniversityStudent receiving the message
      * @param message the contents of the message
      */
-    public ChatThread(UniversityStudent sender, UniversityStudent receiver, String message) {
+    public ChatThread(String sender, String receiver, String message, ClientHandler server) {
         // Constructor
         this.sender = sender;
         this.receiver = receiver;
         this.message = message;
+        this.server = server;
     }
 
     /**
@@ -29,7 +31,8 @@ public class ChatThread implements Runnable {
     public void run() {
         try {
             semaphore.acquire();
-            System.out.println("Chat (Thread-Safe): " + sender.name + " to " + receiver.name + ": " + message);
+            server.addChatMessage(sender, receiver, message);
+            System.out.println("Chat (Thread-Safe): " + sender + " to " + receiver + ": " + message);
         } catch (InterruptedException e) {
             Thread.currentThread().interrupt();
             System.err.println("Chat interrupted: " + e.getMessage());

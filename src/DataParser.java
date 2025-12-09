@@ -11,16 +11,18 @@ public class DataParser {
      * @return a List of student data
      * @throws IOException
      */
-    public static List<UniversityStudent> parseStudents(String filename) throws IOException {
+    public static List<UniversityStudent> parseStudents(String data) {
         List<UniversityStudent> studentList = new ArrayList<>();
 
-        try (BufferedReader br = new BufferedReader(new FileReader(filename))) {
+        try (Scanner sc = new Scanner(data)) {
+            
             String line;
             int lineNumber = 0;
 
             Map<String, String> currentData = null;
 
-            while ((line = br.readLine()) != null) {
+            while (sc.hasNextLine()) {
+                line = sc.nextLine();
                 lineNumber++;
                 line = line.trim();
 

@@ -30,7 +30,7 @@ public class Main {
                 System.out.println(s);
             }
 
-            int score = gradeLab(tc, i + 1);
+            int score = gradeLab(null, tc, i + 1);
             System.out.println("\nTest Case " + (i + 1) + " Final Score: " + score);
             overallScore += score;
             count++;
@@ -124,7 +124,7 @@ public class Main {
      * Accepts a list of UniversityStudent objects and a testCaseNumber (for output clarity).
      * Returns an integer score.
      */
-    public static int gradeLab(List<UniversityStudent> students, int testCaseNumber) {
+    public static int gradeLab(ClientHandler server, List<UniversityStudent> students, int testCaseNumber) {
         int score = 0;
         System.out.println("\n--- Automated Tests for Test Case " + testCaseNumber + " ---");
 
@@ -186,10 +186,10 @@ public class Main {
                 UniversityStudent s1 = students.get(0);
                 UniversityStudent s2 = students.get(1);
                 // Submit multiple concurrent tasks.
-                executor.submit(new FriendRequestThread(s1, s2));
-                executor.submit(new ChatThread(s1, s2, "Hello there!"));
-                executor.submit(new FriendRequestThread(s2, s1));
-                executor.submit(new ChatThread(s2, s1, "Hi back!"));
+                executor.submit(new FriendRequestThread(s1.getName(), s2.getName(), server));
+                executor.submit(new ChatThread(s1.getName(), s2.getName(), "Hello there!", server));
+                executor.submit(new FriendRequestThread(s2.getName(), s1.getName(), server));
+                executor.submit(new ChatThread(s2.getName(), s1.getName(), "Hi back!", server));
                 executor.shutdown();
                 if (!executor.awaitTermination(5, TimeUnit.SECONDS)) {
                     executor.shutdownNow();

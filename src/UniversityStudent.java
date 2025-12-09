@@ -102,7 +102,7 @@ public class UniversityStudent extends Student {
             throw new NumberFormatException("Invalid number format for year: \"" + yearStr + "\" in student entry for " + name + ".");
         }
         try {
-            gpa = Integer.parseInt(gpaStr);
+            gpa = Double.parseDouble(gpaStr);
         } catch (NumberFormatException e) {
             throw new NumberFormatException("Invalid number format for gpa: \"" + gpaStr + "\" in student entry for " + name + ".");
         }

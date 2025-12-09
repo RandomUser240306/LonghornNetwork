@@ -7,7 +7,7 @@ public class GaleShapley {
      * Partitions students into rooms, using stable matching algorithm
      * @param students List of students to be matched
      */
-    public static void assignRoommates(List<UniversityStudent> students) {
+    public static Map<UniversityStudent, UniversityStudent> assignRoommates(List<UniversityStudent> students) {
         Map<UniversityStudent, UniversityStudent> roommatePairs = new HashMap<>();
         Map<UniversityStudent, Integer> nextProposalIndex = new HashMap<>();
         Map<String, UniversityStudent> nameToStudent = new HashMap<>();
@@ -86,5 +86,6 @@ public class GaleShapley {
                 printed.add(partner);
             }
         }
+        return roommatePairs;
     }
 }
