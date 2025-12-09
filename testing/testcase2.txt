@@ -1,0 +1,29 @@
+Student:
+Name: Greg
+Age: 24
+Gender: Male
+Year: 4
+Major: Economics
+GPA: 3.4
+RoommatePreferences: Helen, Ivy
+PreviousInternships: InternshipA
+
+Student:
+Name: Helen
+Age: 24
+Gender: Female
+Year: 4
+Major: Economics
+GPA: 3.5
+RoommatePreferences: Greg, Ivy
+PreviousInternships: InternshipB
+
+Student:
+Name: Ivy
+Age: 25
+Gender: Female
+Year: 4
+Major: Economics
+GPA: 3.8
+RoommatePreferences: Helen, Greg
+PreviousInternships: DummyCompany

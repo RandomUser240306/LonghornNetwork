@@ -1,0 +1,61 @@
+Student:
+Name: Alice
+Age: 20
+Gender: Female
+Year: 2
+Major: Computer Science
+GPA: 3.5
+RoommatePreferences: Bob, Charlie, Frank
+PreviousInternships: Google
+
+Student:
+Name: Bob
+Age: 21
+Gender: Male
+Year: 3
+Major: Computer Science
+GPA: 3.7
+RoommatePreferences: Alice, Charlie, Frank
+PreviousInternships: Google, Microsoft
+
+Student:
+Name: Charlie
+Age: 20
+Gender: Male
+Year: 2
+Major: Mathematics
+GPA: 3.2
+RoommatePreferences: Alice, Bob, Frank
+PreviousInternships: None
+
+Student:
+Name: Frank
+Age: 23
+Gender: Male
+Year: 3
+Major: Chemistry
+GPA: 3.1
+RoommatePreferences: Alice, Bob, Charlie
+PreviousInternships: None
+
+Student:
+Name: Dana
+Age: 22
+Gender: Female
+Year: 4
+Major: Biology
+GPA: 3.8
+RoommatePreferences: Evan
+PreviousInternships: Pfizer
+
+Student:
+Name: Evan
+Age: 22
+Gender: Male
+Year: 4
+Major: Biology
+GPA: 3.6
+RoommatePreferences: Dana
+PreviousInternships: Moderna, Pfizer
+
+

@@ -1,0 +1,29 @@
+Student:
+Name: Jack
+Age: 19
+Gender: Male
+Year: 1
+Major: History
+GPA: 3.0
+RoommatePreferences: Kim
+PreviousInternships: MuseumIntern
+
+Student:
+Name: Kim
+Age: 19
+Gender: Female
+Year: 1
+Major: History
+GPA: 3.2
+RoommatePreferences: Jack
+PreviousInternships: MuseumIntern
+
+Student:
+Name: Leo
+Age: 20
+Gender: Male
+Year: 1
+Major: History
+GPA: 3.5
+RoommatePreferences: 
+PreviousInternships: None

@@ -18,11 +18,12 @@ public class ClientHandler {
     public void importData(String data) {
         students = DataParser.parseStudents(data);
         graph = new StudentGraph(students);
+        chatHistory = new HashMap<>();
+        friendRequestHistory = new HashMap<>();
         for(UniversityStudent s : students) {
             chatHistory.put(s, new ArrayList<>());
             friendRequestHistory.put(s, new ArrayList<>());
         }
-        testNum = 0;
     }
 
     public List<String> findReferralPath(String startStudent, String targetCompany) {

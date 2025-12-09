@@ -69,13 +69,6 @@ public class DataParser {
                     );
                 }
 
-                if (value.isEmpty()) {
-                    throw new IllegalArgumentException(
-                        "Formatting error on line " + lineNumber +
-                        ": Missing value for attribute '" + key + "'."
-                    );
-                }
-
                 currentData.put(key, value);
             }
 

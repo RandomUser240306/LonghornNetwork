@@ -1,0 +1,99 @@
+PS C:\Users\krish\Desktop\ECE 422C\LonghornNetwork\src> java Main.java
+
+========================================
+=== Running Test Case 1 ===
+========================================
+
+--- Built-in Test Data for Test Case 1 ---
+Alice
+Bob
+Charlie
+Frank
+Dana
+Evan
+
+--- Automated Tests for Test Case 1 ---
+
+Student Graph:
+Alice -> [(Bob, 5), (Charlie, 1)]
+Evan -> [(Dana, 6)]
+Frank -> []
+Dana -> [(Evan, 6)]
+Charlie -> [(Alice, 1)]
+Bob -> [(Alice, 5)]
+Test: StudentGraph passed (+30 pts).
+
+Roommate Pairings (Gale-Shapley):
+Alice paired with Bob
+Evan paired with Dana
+Frank paired with Charlie
+Test: GaleShapley passed (+20 pts).
+Test: FriendRequestThread/ChatThread passed (+20 pts).
+ReferralPathFinder returned path: []
+Test: ReferralPathFinder passed (+10 pts).
+Test: Integration passed (+20 pts).
+
+Total Score for Test Case 1: 100
+
+Test Case 1 Final Score: 100
+
+========================================
+=== Running Test Case 2 ===
+========================================
+
+--- Built-in Test Data for Test Case 2 ---
+Greg
+Helen
+Ivy
+
+--- Automated Tests for Test Case 2 ---
+
+Student Graph:
+Ivy -> [(Greg, 2), (Helen, 2)]
+Greg -> [(Helen, 3), (Ivy, 2)]
+Helen -> [(Greg, 3), (Ivy, 2)]
+Test: StudentGraph passed (+30 pts).
+
+Roommate Pairings (Gale-Shapley):
+Greg paired with Helen
+Test: GaleShapley passed (+20 pts).
+Test: FriendRequestThread/ChatThread passed (+20 pts).
+ReferralPathFinder returned path: [Greg, Ivy]
+Test: ReferralPathFinder passed (+10 pts).
+Test: Integration passed (+20 pts).
+
+Total Score for Test Case 2: 100
+
+Test Case 2 Final Score: 100
+
+========================================
+=== Running Test Case 3 ===
+========================================
+
+--- Built-in Test Data for Test Case 3 ---
+Jack
+Kim
+Leo
+
+--- Automated Tests for Test Case 3 ---
+
+Student Graph:
+Kim -> [(Jack, 6), (Leo, 2)]
+Leo -> [(Jack, 2), (Kim, 2)]
+Jack -> [(Kim, 6), (Leo, 2)]
+Test: StudentGraph passed (+30 pts).
+
+Roommate Pairings (Gale-Shapley):
+Kim paired with Jack
+Test: GaleShapley passed (+20 pts).
+Test: FriendRequestThread/ChatThread passed (+20 pts).
+ReferralPathFinder returned path: []
+Test: ReferralPathFinder passed (+10 pts).
+Test: Integration passed (+20 pts).
+
+Total Score for Test Case 3: 100
+
+Test Case 3 Final Score: 100
+
+========================================
+Average Score across all test cases: 100
